@@ -1,0 +1,7 @@
+Stage,Count,Conversion_Rate,Drop_Off_Rate,Drop_Off_Count
+Application,12000,100.0,0.0,0
+Screening,7498,62.48,37.52,4502
+Assessment,5410,72.15,27.85,2088
+Interview,4234,78.26,21.74,1176
+Offer,2315,54.68,45.32,1919
+Hired,1886,81.47,18.53,429
